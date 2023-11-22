@@ -9,7 +9,9 @@ All edits should be made in the `develop` branch.
 
 The `master` branch is used for publishing the compiled end product. The `gh-pages` branch is used for QA.
 
-### 1. Make sure you are able to run middleman on your system.
+### 1. Middleman
+
+Make sure you are able to run middleman on your system.
 ```shell
 EXECJS_RUNTIME=Node bundle exec middleman server
 ```
@@ -17,7 +19,9 @@ EXECJS_RUNTIME=Node bundle exec middleman server
 If you are unable to run middleman, you will not be able to view your changes locally and builds will fail when attempting to publish.
 
 
-### 2. Set up your remotes for QA and Production.
+### 2. Remotes
+
+Set up your remotes for QA and Production.
 The scripts that publish to QA and Production use the `qa` and `upstream` remotes to publish to the respective environments.
 
 Using these specific names for remotes are necessary in order for the scripts to run correctly.
@@ -27,17 +31,23 @@ git remote add qa https://github.com/moxiworks/moxiworks-platform.github.io
 ```
 
 
-### 3. Make sure `qa` `develop` is not ahead of `upstream` `develop` branch.
+### 3. Check remote branches
+
+Make sure `qa` `develop` is not ahead of `upstream` `develop` branch.
 
 If `qa` `develop` is ahead of `upstream` `develop`, check with committer to see if the changes are ready to be published. If they are, either the committer will need to run the publish script or you will need to pull changes from `qa` `develop` and run the publish script.
 
 If changes are not ready to be published to Prod, you will need to make arrangements with committer to determine next steps. 
 
 
-### 4. Make sure your local `develop` is up to date with `upstream` `develop` branch.
+### 4. Sync local develop branch
+
+Make sure your local `develop` is up to date with `upstream` `develop` branch.
 
 
-### 5. Make your changes and preview locally.
+### 5. Make changes
+
+Make your changes and preview locally.
 
 All documents are in the `partials` directory.
 
@@ -47,21 +57,28 @@ Start middleman server to view changes locally.
 EXECJS_RUNTIME=Node bundle exec middleman server
 ```
 
-### 6. Commit your changes to local `develop` branch.
+### 6. Commit changes
+
+Commit your changes to local `develop` branch.
 
 
-### 7. When ready to publish to QA, run the QA publish script
+### 7. Publish to QA
+
+When ready to publish to QA, run the QA publish script
 ```shell
 ./qa_publish.sh
 ```
 
 
-### 8. Verify changes in QA
+### 8. Verify QA
+
+Review your changes in QA to ensure builds ran correctly and no conflicts occurred
 
 
-### 9. When ready to publish to Production, run the Production publish script
+### 9. Publish to Production
+
+When ready to publish to Production, run the Production publish script
 ```shell
 ./publish.sh
 ```
-The build can take a few minutes, once complete you should see the changes in the production environment.
-
+The build can take a few minutes. Once complete you should see the changes in the production environment.
