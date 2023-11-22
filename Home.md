@@ -67,16 +67,6 @@ The build can take a few minutes, once complete you should see the changes in th
 
 
 
-
-## Viewing
-Use middleman to view the documentation locally.
-
-```shell
-EXECJS_RUNTIME=Node bundle exec middleman server
-```
-
-
-
 ## Build
 Middleman is used to build the documentation. 
 
