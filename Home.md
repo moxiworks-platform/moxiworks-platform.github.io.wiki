@@ -22,9 +22,12 @@ If you are unable to run middleman, you will not be able to view your changes lo
 ### 2. Remotes
 
 Set up your remotes for QA and Production.
+
 The scripts that publish to QA and Production use the `qa` and `upstream` remotes to publish to the respective environments.
 
 Using these specific names for remotes are necessary in order for the scripts to run correctly.
+
+QA uses a separate repo:
 
 ```
 git remote add qa https://github.com/moxiworks/moxiworks-platform.github.io
