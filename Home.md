@@ -68,13 +68,6 @@ The build can take a few minutes, once complete you should see the changes in th
 
 
 
-## Publish scripts
-`qa_publish.sh` and `publish.sh` scripts handle publishing to the respective environments.
-
-The script is rudimentary so if you hit conflicts when merging remote develop branch when running the script, it's not going to help you out. Make sure to resolve conflicts before running the script.
-
-
-
 #### Publishing Using a Pull Request
 **FOR REFERENCE ONLY. You should not use this method unless you fully understand the nuances of this deployment process.**
 
