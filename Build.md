@@ -1,0 +1,1 @@
+Middleman is used to build the documentation.
