@@ -35,6 +35,8 @@ Using these specific names for remotes are necessary in order for the scripts to
 git remote add qa https://github.com/moxiworks/moxiworks-platform.github.io
 ```
 
+Note: if you have not worked on this project before you will likely need to request access to the repo.
+
 
 ### 3. Check remote branches
 
