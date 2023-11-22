@@ -67,10 +67,6 @@ The build can take a few minutes, once complete you should see the changes in th
 
 
 
-## Build
-Middleman is used to build the documentation. 
-
-
 
 ## Publish scripts
 `qa_publish.sh` and `publish.sh` scripts handle publishing to the respective environments.
